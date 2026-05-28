@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"D:\\\\Projetos\\\\snmp-monitor\\\\backend\\\\collectors\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"D:\\\\Projetos\\\\snmp-monitor\\\\frontend\\\\src\\\\components\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"D:\\\\Projetos\\\\snmp-monitor\\\\frontend\\\\src\\\\hooks\")"
+    ]
+  }
+}
