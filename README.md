@@ -15,10 +15,10 @@ Monitor de tráfego em tempo real via SNMP. Suporta interfaces IF-MIB (roteadore
 
 ## Configuração
 
-Copie `.env` e ajuste conforme necessário:
+Copie `.env.example` para `.env` e ajuste conforme necessário:
 
 ```bash
-cp .env .env.local   # opcional — o Compose lê .env por padrão
+cp .env.example .env
 ```
 
 Variáveis disponíveis:
